@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xavidop/kojo/releases/download/v0.2.0/kojo_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/xavidop/kojo/releases/download/v0.3.0/kojo_0.3.0_windows_amd64.zip",
             "bin": [
                 "kojo.exe"
             ],
-            "hash": "6a05e9e85a782c12b825c5088408400752defff10673c2272b9c2604a1d9d24b"
+            "hash": "d98d9a9fa93f8090c8b4de37154f695f1028f22d1a01f49a50caa088de9abeea"
         },
         "arm64": {
-            "url": "https://github.com/xavidop/kojo/releases/download/v0.2.0/kojo_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/xavidop/kojo/releases/download/v0.3.0/kojo_0.3.0_windows_arm64.zip",
             "bin": [
                 "kojo.exe"
             ],
-            "hash": "2c942c6d1c844bbb90751a2c700954b8dc3521ea9c89679db620b707f1578bd4"
+            "hash": "2ad0328d47bc6b207f682dbdbdc8ec0941d0e775ca804ebc4ef8160e059cd32d"
         }
     },
     "homepage": "https://xavidop.github.io/kojo/",
