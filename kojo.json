@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xavidop/kojo/releases/download/v0.1.0/kojo_0.1.0_windows_amd64.zip",
+            "bin": [
+                "kojo.exe"
+            ],
+            "hash": "e6496ca4dab09eca56cdb8133a88748f9c5f346deaf1abf6c8f854fe366bb9d0"
+        },
+        "arm64": {
+            "url": "https://github.com/xavidop/kojo/releases/download/v0.1.0/kojo_0.1.0_windows_arm64.zip",
+            "bin": [
+                "kojo.exe"
+            ],
+            "hash": "ea0fbb0bcea3c7103aa0f6a2e458976caf5c9459241f6abaf33893f7d4aea4ed"
+        }
+    },
+    "homepage": "https://xavidop.github.io/kojo/",
+    "license": "Apache-2.0",
+    "description": "Self-hosted software factory: agents that build features, fix bugs, review pull requests and audit security."
+}
